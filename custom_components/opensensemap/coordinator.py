@@ -25,6 +25,7 @@ from .const import (
     MEASUREMENT_TEMPERATURE,
     SENSOR_CONFIGS,
     SOFTWARE_TYPE,
+    VERSION,
 )
 
 _LOGGER = logging.getLogger(__name__)
@@ -146,11 +147,11 @@ class OpenSenseMapCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         # Build headers
         headers = {
             "Content-Type": "application/json; charset=utf-8",
-            "User-Agent": f"{SOFTWARE_TYPE}/1.0.0",
+            "User-Agent": f"{SOFTWARE_TYPE}/{VERSION}",
         }
 
         if self._access_token:
-            headers["Authorization"] = f"Bearer {self._access_token}"
+            headers["Authorization"] = self._access_token
 
         if self.debug_mode:
             self.last_request_data = {

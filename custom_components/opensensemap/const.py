@@ -2,6 +2,7 @@
 from datetime import timedelta
 
 DOMAIN = "opensensemap"
+VERSION = "1.0.1"
 
 # API Configuration
 API_URL = "https://api.opensensemap.org/boxes/{box_id}/data"

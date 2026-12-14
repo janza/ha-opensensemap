@@ -14,7 +14,7 @@ from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from .const import CONF_BOX_ID, DOMAIN
+from .const import CONF_BOX_ID, DOMAIN, VERSION
 from .coordinator import OpenSenseMapCoordinator
 
 # Status options for the enum sensor
@@ -66,7 +66,7 @@ class OpenSenseMapStatusSensor(
             name=f"OpenSenseMap ({self._box_id[:8]}...)",
             manufacturer="OpenSenseMap",
             model="SenseBox",
-            sw_version="1.0.0",
+            sw_version=VERSION,
         )
 
     @property
