@@ -4,11 +4,11 @@
   "codeowners": ["@blitt001"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/blitt001/ha-opensensemap",
+  "documentation": "https://github.com/janza/ha-opensensemap",
   "homeassistant": "2024.1.0",
   "integration_type": "service",
   "iot_class": "cloud_push",
-  "issue_tracker": "https://github.com/blitt001/ha-opensensemap/issues",
+  "issue_tracker": "https://github.com/janza/ha-opensensemap/issues",
   "requirements": [],
   "version": "1.0.0"
 }
