@@ -37,15 +37,15 @@ from .const import (
 
 _LOGGER = logging.getLogger(__name__)
 
-# OpenSenseMap box IDs are 24-character hex strings
-BOX_ID_PATTERN = re.compile(r"^[a-fA-F0-9]{24}$")
-# Sensor IDs are also 24-character hex strings
+# OpenSenseMap box IDs are arbitrary strings of up to 24 characters
+BOX_ID_MAX_LENGTH = 24
+# Sensor IDs are 24-character hex strings
 SENSOR_ID_PATTERN = re.compile(r"^[a-fA-F0-9]{24}$")
 
 
 def validate_box_id(box_id: str) -> bool:
     """Validate the box ID format."""
-    return bool(BOX_ID_PATTERN.match(box_id))
+    return 0 < len(box_id) <= BOX_ID_MAX_LENGTH
 
 
 def validate_sensor_id(sensor_id: str) -> bool:

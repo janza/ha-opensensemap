@@ -63,7 +63,7 @@ Click the button above, or follow these steps:
 2. Click **Add Integration**
 3. Search for **OpenSenseMap**
 4. Follow the setup wizard:
-   - Enter your SenseBox ID (24-character hex string)
+   - Enter your SenseBox ID (any string up to 24 characters)
    - Optionally enter your access token
    - Map your Home Assistant sensors to OpenSenseMap sensor IDs
    - Configure update interval (default: 5 minutes, minimum: 1 minute)
@@ -72,8 +72,8 @@ Click the button above, or follow these steps:
 
 1. Log in to your account at [opensensemap.org](https://opensensemap.org/account)
 2. Select your SenseBox
-3. The **SenseBox ID** is the 24-character string in the URL or on the box details page
-4. Click on each sensor to find its **Sensor ID** (also a 24-character hex string)
+3. The **SenseBox ID** is the string in the URL or on the box details page
+4. Click on each sensor to find its **Sensor ID** (a 24-character hex string)
 
 Example IDs:
 - SenseBox ID: `5a1b2c3d4e5f6a7b8c9d0e1f`
@@ -228,7 +228,7 @@ Check that your sensor IDs are correct and match the sensors configured in your 
 
 ### Invalid Box ID or Sensor ID
 
-Both IDs must be 24-character hexadecimal strings (e.g., `5a1b2c3d4e5f6a7b8c9d0e1f`).
+The SenseBox ID can be any string up to 24 characters. Sensor IDs must be 24-character hexadecimal strings (e.g., `5a1b2c3d4e5f6a7b8c9d0e1f`).
 
 ## Requirements
 

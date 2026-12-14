@@ -47,7 +47,7 @@
       }
     },
     "error": {
-      "invalid_box_id": "Invalid SenseBox ID format. It should be a 24-character hex string.",
+      "invalid_box_id": "Invalid SenseBox ID. It must be 1 to 24 characters long.",
       "invalid_sensor_id": "Invalid sensor ID format. Sensor IDs should be 24-character hex strings.",
       "no_sensor_configured": "Please configure at least one sensor mapping.",
       "incomplete_sensor_pair": "Each sensor needs both an ID and an entity. Please complete or remove partial mappings."
